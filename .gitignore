@@ -1,0 +1,23 @@
+# Python
+.venv/
+**/__pycache__/
+*.py[cod]
+# Secrets
+**/.env
+**/.env.local
+!**/.env.example
+# Frontend
+frontend/node_modules/
+frontend/dist/
+# Satellite transient downloads
+satellite/outputs/raw/
+satellite/outputs/sentinel1/raw/
+satellite/outputs/sentinel1/processed/*.tif
+satellite/outputs/processed/
+satellite/outputs/screening/
+satellite/*.part
+
+backend/.env
+satellite/.env
+frontend/.env.local
+**/*.pyc

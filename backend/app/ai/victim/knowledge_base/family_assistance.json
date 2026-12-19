@@ -1,0 +1,44 @@
+{
+  "id": "KB-FAMILY-001",
+  "category": "family_assistance",
+  "source": "AEGIS Family Assistance Protocol",
+  "verified": true,
+  "guidance": {
+    "en": {
+      "title": "Family Assistance & Location Updates",
+      "immediate_actions": [
+        "Check the timestamp and verification status of the update before acting.",
+        "Use only the authorized relief centre or helpline contact listed in the update.",
+        "Check official road access and evacuation advisories before travelling to any location."
+      ],
+      "precautions": [
+        "Treat unverified or incomplete location reports with caution until confirmed by authorized personnel.",
+        "Do not share private locations publicly or travel through flooded or restricted zones."
+      ]
+    },
+    "hi": {
+      "title": "परिवार सहायता और स्थान अपडेट",
+      "immediate_actions": [
+        "कोई भी कदम उठाने से पहले अपडेट का समय और सत्यापन स्थिति (verified/unverified) जाँचें।",
+        "केवल अपडेट में दिए गए अधिकृत राहत केंद्र या हेल्पलाइन नंबर से संपर्क करें।",
+        "किसी भी स्थान पर जाने से पहले आधिकारिक सड़क और सुरक्षा सूचनाएँ देख लें।"
+      ],
+      "precautions": [
+        "असत्यापित (unverified) या अधूरी जानकारी की पुष्टि अधिकृत अधिकारियों से होने तक सावधानी रखें।",
+        "निजी स्थान सार्वजनिक रूप से साझा न करें और बाढ़ या प्रतिबंधित क्षेत्रों से यात्रा न करें।"
+      ]
+    },
+    "mr": {
+      "title": "कुटुंब सहाय्य आणि स्थान अपडेट",
+      "immediate_actions": [
+        "कोणतीही कृती करण्यापूर्वी अपडेटची वेळ आणि पडताळणी स्थिती (verified/unverified) तपासा.",
+        "अपडेटमध्ये दिलेल्या अधिकृत मदत केंद्राशी किंवा हेल्पलाइनशीच संपर्क साधा.",
+        "प्रवासापूर्वी अधिकृत रस्ता सुरक्षा आणि निर्गमन सूचना तपासा."
+      ],
+      "precautions": [
+        "असत्यापित किंवा अपूर्ण माहितीची अधिकृत पुष्टी होईपर्यंत सावधगिरी बाळगा.",
+        "खाजगी ठिकाणाची माहिती सार्वजनिकपणे शेअर करू नका आणि पूरग्रस्त किंवा प्रतिबंधित भागातून प्रवास करू नका."
+      ]
+    }
+  }
+}

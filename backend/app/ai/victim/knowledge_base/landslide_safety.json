@@ -1,0 +1,44 @@
+{
+  "id": "KB-LANDSLIDE-001",
+  "category": "landslide",
+  "source": "Curated Disaster Safety Guidelines",
+  "verified": true,
+  "guidance": {
+    "en": {
+      "title": "Landslide Safety Guidance",
+      "immediate_actions": [
+        "Move away from the path of a landslide or debris flow to higher, stable ground.",
+        "Listen for unusual sounds such as cracking trees, boulders knocking, or rumbling.",
+        "Alert neighbors and local emergency services if you notice sudden cracks or tilting poles."
+      ],
+      "precautions": [
+        "Do not cross areas with loose rocks, mudflows, or leaning trees.",
+        "Stay away from the slide area after an event as secondary slides can occur."
+      ]
+    },
+    "hi": {
+      "title": "भूस्खलन सुरक्षा मार्गदर्शन",
+      "immediate_actions": [
+        "भूस्खलन या मलबे के रास्ते से दूर सुरक्षित और स्थिर ऊँचे स्थान पर जाएँ।",
+        "पेड़ों के टूटने या पत्थरों के लुढ़कने जैसी असामान्य आवाज़ों पर ध्यान दें।",
+        "यदि दीवारों में अचानक दरारें या खंभे झुकते दिखें तो पड़ोसियों और प्रशासन को सूचित करें।"
+      ],
+      "precautions": [
+        "ढीले पत्थरों, कीचड़ या झुके हुए पेड़ों वाले क्षेत्र को पार न करें।",
+        "घटना के तुरंत बाद उस क्षेत्र में न लौटें क्योंकि दोबारा भूस्खलन हो सकता है।"
+      ]
+    },
+    "mr": {
+      "title": "भूस्खलन सुरक्षा मार्गदर्शन",
+      "immediate_actions": [
+        "भूस्खलन किंवा दगड-मातीच्या मार्गापासून दूर सुरक्षित व स्थिर जागी जा.",
+        "झाडे तुटण्याचा किंवा दगड कोसळण्याचा आवाज आल्यास त्वरित सतर्क व्हा.",
+        "अचानक भेगा किंवा झुकलेले खांब दिसल्यास शेजाऱ्यांना व आपत्कालीन सेवांना कळवा."
+      ],
+      "precautions": [
+        "सैल दगड, चिखल किंवा झुकलेली झाडे असलेल्या भागातून जाऊ नका.",
+        "पुन्हा भूस्खलन होऊ शकते म्हणून ताबडतोब त्या ठिकाणी परत जाऊ नका."
+      ]
+    }
+  }
+}

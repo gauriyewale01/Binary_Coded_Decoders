@@ -1,0 +1,11 @@
+.env
+.env.*.local
+outputs/raw/
+outputs/sentinel1/raw/
+outputs/sentinel1/processed/*.tif
+outputs/processed/
+outputs/screening/
+*.part
+__pycache__/
+outputs/jobs/
+outputs/latest_run.json

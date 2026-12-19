@@ -1,0 +1,58 @@
+{
+  "victim_reports": [
+    {
+      "incident_id": "SEC-301",
+      "description": "Blocked road near old bridge due to fallen tree and live wire",
+      "severity": "Critical",
+      "address": "Godavari Bridge, Nashik",
+      "latitude": 20.005,
+      "longitude": 73.79,
+      "timestamp": "2026-12-18T08:00:00Z",
+      "status": "Pending",
+      "field_verified": false
+    },
+    {
+      "incident_id": "SEC-302",
+      "description": "Stranded civilians waiting for evacuation near bridge",
+      "severity": "High",
+      "address": "Godavari Bridge, Nashik",
+      "latitude": 20.006,
+      "longitude": 73.791,
+      "timestamp": "2026-12-18T08:10:00Z",
+      "status": "Unresolved",
+      "field_verified": false
+    }
+  ],
+  "satellite_intelligence": [
+    {
+      "sensor": "Sentinel-1 GRD / Sentinel-2 L2A",
+      "bbox_wgs84": [
+        73.75,
+        19.95,
+        73.85,
+        20.05
+      ],
+      "warning": "Potential flood extent estimate only; not confirmed security condition."
+    }
+  ],
+  "evacuation_notices": [
+    {
+      "notice_id": "EV-1",
+      "updated_at": "2026-12-16T08:00:00Z",
+      "conflict_detected": true,
+      "conflict_reason": "Two shelters listed for Ward 4"
+    }
+  ],
+  "department_updates": [
+    {
+      "from_department": "Rescue",
+      "request": "Crowd cordon support at evacuation staging area"
+    }
+  ],
+  "operational_updates": [
+    {
+      "update_id": "OP-1",
+      "status": "delayed"
+    }
+  ]
+}

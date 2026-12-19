@@ -1,0 +1,50 @@
+{
+  "id": "KB-FLOOD-001",
+  "category": "flood",
+  "source": "Curated Disaster Safety Guidelines (NDMA/IFRC style - Hackathon Reference)",
+  "verified": true,
+  "guidance": {
+    "en": {
+      "title": "Flood Safety Guidance",
+      "immediate_actions": [
+        "Move to higher ground or an upper floor away from rising water if safe to do so.",
+        "Turn off electricity and gas at the main switch only if you can reach them safely while dry.",
+        "Keep drinking water, medicines, torch, phone, and important documents in a waterproof bag.",
+        "If water is rising rapidly around your building, call local emergency services immediately."
+      ],
+      "precautions": [
+        "Never walk, swim, or drive through moving floodwater.",
+        "Avoid touching electrical appliances or downed power lines when wet.",
+        "Do not return to a flooded area until authorities announce it is safe."
+      ]
+    },
+    "hi": {
+      "title": "बाढ़ सुरक्षा मार्गदर्शन",
+      "immediate_actions": [
+        "यदि सुरक्षित हो तो ऊँचे स्थान या ऊपरी मंजिल पर चले जाएँ।",
+        "केवल सूखे होने और सुरक्षित पहुँच होने पर ही मुख्य बिजली/गैस स्विच बंद करें।",
+        "पीने का पानी, दवाइयाँ, टॉर्च, फोन और जरूरी दस्तावेज वाटरप्रूफ बैग में रखें।",
+        "यदि पानी तेजी से बढ़ रहा है, तो तुरंत स्थानीय आपातकालीन सेवाओं को कॉल करें।"
+      ],
+      "precautions": [
+        "बहते हुए बाढ़ के पानी में कभी न चलें, तैरें या गाड़ी न चलाएँ।",
+        "गीले हाथों से बिजली के उपकरणों या टूटे हुए तारों को न छुएँ।",
+        "प्रशासन की अनुमति के बिना बाढ़ प्रभावित क्षेत्र में वापस न लौटें।"
+      ]
+    },
+    "mr": {
+      "title": "पूर सुरक्षा मार्गदर्शन",
+      "immediate_actions": [
+        "सुरक्षित असल्यास उंच जागी किंवा वरच्या मजल्यावर जा.",
+        "कोरडे असताना आणि सुरक्षितपणे पोहोचता येत असल्यासच मुख्य वीज/गॅस स्विच बंद करा.",
+        "पिण्याचे पाणी, औषधे, टॉर्च, फोन आणि महत्त्वाची कागदपत्रे वॉटरप्रूफ बॅगमध्ये ठेवा.",
+        "पाणी वेगाने वाढत असल्यास त्वरित स्थानिक आपत्कालीन सेवांना कॉल करा."
+      ],
+      "precautions": [
+        "वाहत्या पुराच्या पाण्यातून कधीही चालू, पोहू किंवा वाहन चालवू नका.",
+        "ओले असताना विजेच्या उपकरणांना किंवा तुटलेल्या तारांना हात लावू नका.",
+        "प्रशासनाने सुरक्षित घोषित केल्याशिवाय पूरग्रस्त भागात परत जाऊ नका."
+      ]
+    }
+  }
+}

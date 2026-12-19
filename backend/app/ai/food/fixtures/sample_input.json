@@ -1,0 +1,102 @@
+{
+  "victim_reports": [
+    {
+      "incident_id": "AEGIS-101",
+      "description": "Family trapped by flood, urgently need 10 drinking water bottles and 5 blankets",
+      "severity": "Critical",
+      "latitude": 19.9975,
+      "longitude": 73.7898,
+      "address": "Panchavati, Nashik"
+    }
+  ],
+  "resource_requests": [
+    {
+      "request_id": "REQ-201",
+      "category": "food",
+      "quantity_requested": 150,
+      "urgency": "High",
+      "location_name": "Panchavati Relief Camp",
+      "latitude": 20.005,
+      "longitude": 73.792,
+      "status": "Pending"
+    },
+    {
+      "request_id": "REQ-202",
+      "category": "water",
+      "quantity_requested": 300,
+      "urgency": "Critical",
+      "location_name": "Gangapur Road Camp",
+      "latitude": 20.012,
+      "longitude": 73.758,
+      "status": "Pending"
+    },
+    {
+      "request_id": "REQ-201",
+      "category": "food",
+      "quantity_requested": 150,
+      "urgency": "High",
+      "location_name": "Panchavati Relief Camp",
+      "status": "Pending"
+    }
+  ],
+  "inventory": [
+    {
+      "item_id": "INV-001",
+      "category": "food",
+      "quantity_available": 200,
+      "warehouse_name": "Nashik Central Warehouse",
+      "latitude": 19.99,
+      "longitude": 73.78,
+      "expiry_date": "2027-01-15T00:00:00Z",
+      "last_updated": "2026-12-18T02:00:00Z"
+    },
+    {
+      "item_id": "INV-002",
+      "category": "water",
+      "quantity_available": 100,
+      "warehouse_name": "Satpur Depot",
+      "latitude": 20.0,
+      "longitude": 73.74,
+      "expiry_date": "2026-12-22T00:00:00Z",
+      "last_updated": "2026-12-18T01:00:00Z"
+    },
+    {
+      "item_id": "INV-003",
+      "category": "blankets",
+      "quantity_available": 50,
+      "warehouse_name": "Old Store",
+      "expiry_date": "2026-12-01T00:00:00Z",
+      "last_updated": "2026-12-10T00:00:00Z"
+    }
+  ],
+  "distributions": [
+    {
+      "distribution_id": "DIST-01",
+      "category": "food",
+      "quantity_allocated": 80,
+      "quantity_dispatched": 60,
+      "quantity_delivered": 40
+    }
+  ],
+  "deliveries": [
+    {
+      "delivery_id": "DLV-1",
+      "status": "Delivered",
+      "destination": "Panchavati"
+    },
+    {
+      "delivery_id": "DLV-2",
+      "status": "Delayed",
+      "destination": "Gangapur Road Camp",
+      "is_incomplete": true
+    }
+  ],
+  "cross_department_requests": [
+    {
+      "from_department": "Medical",
+      "category": "water",
+      "quantity": 50,
+      "reason": "ORS preparation"
+    }
+  ]
+}

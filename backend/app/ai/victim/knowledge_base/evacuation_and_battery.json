@@ -1,0 +1,44 @@
+{
+  "id": "KB-EVAC-001",
+  "category": "evacuation",
+  "source": "Curated Emergency Preparedness Guidelines",
+  "verified": true,
+  "guidance": {
+    "en": {
+      "title": "Evacuation & Low-Battery Communication",
+      "immediate_actions": [
+        "Follow official instructions from local authorities regarding evacuation routes and relief centres.",
+        "Carry essentials: drinking water, medicines, ID/important documents, phone charger/power bank, torch.",
+        "To save battery: lower screen brightness, close unused apps, turn off Bluetooth/Wi-Fi if not needed, and use SMS when signal is weak."
+      ],
+      "precautions": [
+        "Never rely on unverified shortcuts or rumored evacuation paths.",
+        "Inform a trusted contact or authority of your location while you still have battery."
+      ]
+    },
+    "hi": {
+      "title": "निकासी और कम बैटरी संचार",
+      "immediate_actions": [
+        "निकासी मार्ग और राहत केंद्रों के लिए केवल स्थानीय प्रशासन के आधिकारिक निर्देशों का पालन करें।",
+        "जरूरी सामान साथ रखें: पानी, दवाइयाँ, पहचान पत्र, चार्जर/पावर बैंक, टॉर्च।",
+        "बैटरी बचाने के लिए: स्क्रीन की चमक कम करें, अनावश्यक ऐप बंद करें और कम सिग्नल में SMS का उपयोग करें।"
+      ],
+      "precautions": [
+        "असत्यापित रास्तों या अफवाहों पर भरोसा न करें।",
+        "बैटरी रहते किसी भरोसेमंद व्यक्ति या अधिकारी को अपना स्थान बता दें।"
+      ]
+    },
+    "mr": {
+      "title": "स्थलांतर आणि कमी बॅटरी संपर्क",
+      "immediate_actions": [
+        "स्थलांतर मार्ग आणि मदत केंद्रांसाठी फक्त स्थानिक प्रशासनाच्या अधिकृत सूचनांचे पालन करा.",
+        "आवश्यक वस्तू सोबत घ्या: पाणी, औषधे, ओळखपत्रे, चार्जर/पॉवर बँक, टॉर्च.",
+        "बॅटरी वाचवण्यासाठी: स्क्रीन ब्राइटनेस कमी करा, न लागणारे ॲप्स बंद करा आणि कमी सिग्नलमध्ये SMS वापरा."
+      ],
+      "precautions": [
+        "असत्यापित मार्ग किंवा अफवांवर विश्वास ठेवू नका.",
+        "बॅटरी असतानाच विश्वासू व्यक्तीला किंवा अधिकाऱ्यांना तुमचे ठिकाण कळवा."
+      ]
+    }
+  }
+}

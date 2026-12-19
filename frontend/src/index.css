@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-surface text-navy-900 font-sans antialiased; }
+  :focus-visible { outline: 3px solid #2F6FDE; outline-offset: 2px; border-radius: 4px; }
+  @media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+}
+
+@layer components {
+  .panel { @apply rounded-lg border border-surface-line bg-surface-card shadow-panel; }
+  .panel-title { @apply text-base font-semibold text-navy-900; }
+  .maplibregl-popup-content { font-family: inherit; padding: 12px 14px; border-radius: 8px; }
+  .maplibregl-ctrl-group button { width: 36px; height: 36px; }
+}
+
+/* AEGIS authentication and citizen experience refresh */
+.aegis-auth-page { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(420px, .88fr); background: #f5f7fb; color: #0a1b33; }
+.aegis-auth-visual { min-height: 100vh; position: relative; overflow: hidden; isolation: isolate; background: #071c35; color: white; }
+.aegis-auth-image, .aegis-auth-shade { position: absolute; inset: 0; }
+.aegis-auth-image { z-index: -2; background: url('/images/aegis-relief-hero.png') center center / cover no-repeat; transform: scale(1.015); animation: aegis-image-settle 1.1s ease-out both; }
+.aegis-auth-shade { z-index: -1; background: linear-gradient(90deg,rgba(4,20,42,.92) 0%,rgba(5,25,49,.74) 48%,rgba(5,25,49,.13) 100%),linear-gradient(0deg,rgba(4,18,35,.72),transparent 48%); }
+.aegis-auth-brand { position: absolute; top: 38px; left: clamp(28px,5vw,72px); display: flex; align-items: center; gap: 12px; }
+.aegis-brand-mark { width: 43px; height: 43px; display: grid; place-items: center; border-radius: 14px 14px 14px 4px; background: linear-gradient(145deg,#ff8a4c,#df421d); color: white; font-size: 24px; font-weight: 900; box-shadow: 0 8px 24px #e45b3144; }
+.aegis-auth-brand span { display: block; font-size: 22px; font-weight: 850; letter-spacing: .16em; line-height: 1.1; }
+.aegis-auth-brand small,.aegis-auth-mobile-brand small { display: block; margin-top: 4px; font-size: 8px; letter-spacing: .18em; opacity: .8; }
+.aegis-auth-story { position: absolute; left: clamp(28px,5vw,72px); right: 40px; top: 27%; max-width: 590px; }
+.aegis-eyebrow { display: inline-flex; align-items: center; gap: 9px; padding: 8px 12px; border: 1px solid #ffffff50; border-radius: 30px; color: #e8f3ff; font-size: 10px; font-weight: 800; letter-spacing: .16em; background: #ffffff12; backdrop-filter: blur(8px); }
+.aegis-eyebrow span { width: 7px; height: 7px; border-radius: 50%; background: #71e0b0; box-shadow: 0 0 0 4px #71e0b033; }
+.aegis-auth-story h1 { margin: 24px 0 14px; font-size: clamp(36px,4.4vw,60px); line-height: 1.07; font-weight: 800; letter-spacing: -.045em; }
+.aegis-auth-story h1 em { color: #ffb184; font-style: normal; }
+.aegis-auth-story > p { max-width: 470px; color: #d8e5f4; font-size: 15px; line-height: 1.8; }
+.aegis-visual-points { display: grid; gap: 17px; margin-top: 35px; }
+.aegis-visual-points > div { display: flex; align-items: center; gap: 13px; }
+.aegis-visual-points svg { width: 38px; height: 38px; padding: 9px; border: 1px solid #ffffff44; border-radius: 12px; color: #ffc19e; background: #ffffff16; }
+.aegis-visual-points b,.aegis-visual-points small { display: block; }
+.aegis-visual-points b { font-size: 13px; }
+.aegis-visual-points small { margin-top: 3px; color: #c5d4e5; font-size: 11px; }
+.aegis-image-caption { position: absolute; bottom: 28px; left: clamp(28px,5vw,72px); color: #dce8f5; font-size: 11px; letter-spacing: .06em; }
+.aegis-auth-form-side { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 48px clamp(24px,5vw,76px) 24px; }
+.aegis-login-card { width: 100%; max-width: 430px; padding: 30px; border: 1px solid #e6ebf2; border-radius: 22px; background: rgba(255,255,255,.88); box-shadow: 0 22px 60px #102b5012; backdrop-filter: blur(14px); }
+.aegis-form-kicker { color: #dc5a2a; font-size: 10px; font-weight: 850; letter-spacing: .2em; }
+.aegis-login-card h2 { margin: 10px 0 7px; color: #0a1b33; font-size: 32px; font-weight: 850; letter-spacing: -.04em; }
+.aegis-form-intro { margin-bottom: 28px; color: #64748b; font-size: 13px; line-height: 1.7; }
+.aegis-login-form { display: grid; gap: 19px; }
+.aegis-login-form label { color: #1b2c43; font-size: 12px; font-weight: 750; }
+.aegis-login-form input { min-height: 48px; border-radius: 10px; border-color: #dbe2ec; background: #fff; font-size: 13px; }
+.aegis-login-form input:focus { border-color: #376fc0; box-shadow: 0 0 0 3px #376fc01a; }
+.aegis-password-wrap { position: relative; }
+.aegis-password-wrap input { padding-right: 46px; }
+.aegis-password-toggle { position: absolute; top: 50%; right: 13px; transform: translateY(-50%); color: #718096; }
+.aegis-password-toggle svg { width: 18px; height: 18px; }
+.aegis-login-meta { display: flex; justify-content: space-between; color: #7b8798; font-size: 10px; }
+.aegis-login-meta span:first-child { display: inline-flex; align-items: center; gap: 5px; }
+.aegis-login-meta svg { width: 13px; height: 13px; }
+.aegis-login-submit { min-height: 49px; border-radius: 10px !important; background: #102b50 !important; box-shadow: 0 8px 18px #102b5026; }
+.aegis-login-submit:hover { background: #173d6d !important; }
+.aegis-register-prompt { margin-top: 22px; color: #64748b; text-align: center; font-size: 12px; }
+.aegis-register-prompt a { display: inline-flex; align-items: center; gap: 5px; color: #c94e25; font-weight: 800; }
+.aegis-register-prompt svg { width: 13px; height: 13px; }
+.aegis-login-help { margin-top: 25px; padding-top: 19px; border-top: 1px solid #e4e9f0; color: #718096; text-align: center; font-size: 10px; }
+.aegis-login-help a { color: #c94e25; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.aegis-auth-footer { margin-top: 34px; color: #9aa5b4; text-align: center; font-size: 9px; }
+.aegis-auth-mobile-brand { display: none; }
+.citizen-welcome { position: relative; overflow: hidden; border-radius: 20px; background: linear-gradient(90deg,rgba(7,25,48,.98) 0%,rgba(10,39,70,.92) 52%,rgba(10,39,70,.45) 100%),url('/images/aegis-relief-hero.png') center 48% / cover no-repeat; color: #fff; box-shadow: 0 16px 35px #102b501c; }
+.citizen-welcome:after { content: ''; position: absolute; width: 260px; height: 260px; right: -85px; bottom: -160px; border: 1px solid #ffffff25; border-radius: 50%; box-shadow: 0 0 0 30px #ffffff08,0 0 0 60px #ffffff06; }
+.citizen-stat-card { border: 1px solid #e8edf4; border-radius: 15px; background: #fff; padding: 17px; box-shadow: 0 4px 14px #102b5008; }
+.citizen-section-card { border: 1px solid #e8edf4; border-radius: 16px; background: #fff; box-shadow: 0 5px 18px #102b5008; }
+@media (max-width: 900px) { .aegis-auth-page { grid-template-columns: minmax(0,1fr) minmax(380px,.9fr); } .aegis-auth-story h1 { font-size: 40px; } .aegis-auth-story { top: 25%; } }
+@keyframes aegis-image-settle { from { transform: scale(1.07); filter: saturate(.8); } to { transform: scale(1.015); filter: saturate(1); } }
+@media (max-width: 700px) { .aegis-auth-page { display: flex; flex-direction: column; background: #f5f7fb; } .aegis-auth-visual { display: block; min-height: 245px; } .aegis-auth-brand { top: 18px; left: 22px; } .aegis-auth-story { top: 86px; left: 22px; right: 20px; } .aegis-auth-story h1 { margin: 12px 0 7px; font-size: 27px; } .aegis-auth-story > p { max-width: 390px; font-size: 11px; line-height: 1.5; } .aegis-eyebrow { padding: 5px 9px; font-size: 8px; } .aegis-visual-points,.aegis-image-caption { display: none; } .aegis-auth-form-side { min-height: calc(100vh - 245px); padding: 25px 22px 20px; } .aegis-auth-mobile-brand { display: none; } .aegis-auth-mobile-brand b { display: block; font-size: 19px; letter-spacing: .15em; } .aegis-auth-mobile-brand small { color: #718096; font-size: 8px; } .aegis-login-card { padding: 24px 20px; border-radius: 18px; } .aegis-login-card h2 { font-size: 29px; } .aegis-auth-footer { margin-top: auto; padding-top: 40px; } }
+
+.aegis-large-text { font-size: 112%; }

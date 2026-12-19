@@ -1,0 +1,102 @@
+{
+  "incidents": [
+    {
+      "incident_id": "AEGIS-501",
+      "description": "Flooded ward, trapped family with injured elder, blocked road and water shortage",
+      "hazard_type": "flood",
+      "severity": "Critical",
+      "address": "Panchavati, Nashik",
+      "timestamp": "2026-12-18T08:00:00Z",
+      "assigned_department": null,
+      "verified": false,
+      "sources": [
+        "rescue",
+        "medical",
+        "food_resources"
+      ]
+    },
+    {
+      "incident_id": "AEGIS-501",
+      "description": "Flooded ward, trapped family with injured elder",
+      "hazard_type": "flood",
+      "severity": "Critical",
+      "address": "Panchavati, Nashik",
+      "sources": [
+        "security"
+      ]
+    }
+  ],
+  "sos_reports": [
+    {
+      "request_id": "SOS-701",
+      "status": "Received"
+    },
+    {
+      "request_id": "SOS-701",
+      "status": "Received"
+    }
+  ],
+  "department_ai_outputs": {
+    "rescue": {
+      "generated_at": "2026-12-18T08:05:00Z",
+      "operational_briefing": "Boat unit standby.",
+      "pending_or_blocked_tasks": [
+        {
+          "id": "B1"
+        }
+      ]
+    },
+    "medical": {
+      "generated_at": "2026-12-18T08:05:00Z",
+      "situation_report": "1 bed available.",
+      "medical_resource_shortages": [
+        {
+          "item_id": "MR-1"
+        }
+      ]
+    },
+    "food_resources": {
+      "generated_at": "2026-12-18T08:05:00Z",
+      "situation_report": "Water shortage.",
+      "shortages_and_surplus": [
+        {
+          "category": "water",
+          "status": "SHORTAGE"
+        }
+      ]
+    }
+  },
+  "admin_records": {
+    "pending_acknowledgements": [
+      {
+        "dept": "security",
+        "incident_id": "AEGIS-501"
+      }
+    ],
+    "overdue_tasks": [
+      {
+        "task_id": "T-12",
+        "department": "food_resources"
+      }
+    ],
+    "unresolved_cross_department_requests": [
+      {
+        "from": "medical",
+        "to": "rescue",
+        "note": "Extraction"
+      }
+    ]
+  },
+  "satellite_intelligence": [
+    {
+      "sensor": "Sentinel-2 L2A",
+      "bbox_wgs84": [
+        73.7,
+        19.9,
+        73.9,
+        20.1
+      ],
+      "confidence": "estimate_only"
+    }
+  ]
+}
